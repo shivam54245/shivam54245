@@ -1,14 +1,8 @@
-- 👋 Hi, I’m @shivam54245
-- 👀 I’m interested in Cybersecurity
-- 🌱 I’m currently learning Design Patterns for SWE
-- 💞️ I’m open to collaborate on medium complexity projects. 
-- 📫 Reach me at shivam54245@gmail.com
-- 😄 Pronouns: She/They
-- ⚡ Fun fact: Idk, I love Neovim keybinds ig? Without knowing how to properly touch type.
+Hi, I’m @shivam54245.
 
-#### About me:
- - A gugu-gaga man-child that apparently knows a lil bit of shit about computers and thinks that's all that matters in life, ignoring any reality checks that may come his way and try to threaten his fragile ego. <br>
- - Hates AI craze, dependency, and soulless slop being put out in the world using it in the name of rapid iteration. <br>
- - Stubburn af. <br>
- 
+- **Interested in:** 3D rasterization and computer graphics
+- **Currently learning:** AppSec and backend development
+- **Open to:** Collaborating on medium-complexity projects
+- **Pronouns:** She/They
+- **Contact:** `shivam54245 [at] gmail [dot] com`
 
